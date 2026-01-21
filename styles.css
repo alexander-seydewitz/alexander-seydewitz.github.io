@@ -1,0 +1,22 @@
+.header-style 
+    {
+        background-color: #949494;
+        padding: 20px;
+        font: 24px Arial, sans-serif;
+        text-align: center;
+    }
+
+.body-style 
+    {
+        margin: 20px;
+        font: 18px Arial, sans-serif;
+        text-align: left;
+    }
+
+.footer-style 
+    {
+        background-color: #949494;
+        padding: 20px;
+        font: 16px Arial, sans-serif;
+        text-align: center;
+    }
